@@ -72,6 +72,7 @@ The tag is the answer. Everything here was checked on a real listing page, not o
 - [Smol Launch](https://smollaunch.com) — Small launch board for indie products · products · global · `eyes+dofollow` · listed products get `rel="noopener noreferrer"` while paid placements are correctly marked `rel="sponsored nofollow"`
 - [Uneed](https://www.uneed.best) — Daily and weekly tool launches · products · global · `unknown` · the tool's own link is rendered in the browser, so we could not read its attributes from outside
 - [BetaList](https://betalist.com) — Pre-launch and early-stage startups · products · global · `spike-only` · the visit link goes through an internal redirect marked `rel="noopener nofollow"`, so the link does not count for you
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ### 4. What are the honest Product Hunt alternatives?
 

@@ -98,12 +98,13 @@ None of these will give you a link that counts. All of them will give you people
 
 ### 6. Can an agent query who's shipping what?
 
-Almost never. Nearly every directory on this page is a website and nothing else — an assistant can only read what it happens to have crawled. Two things are actually machine-queryable, and they do different jobs.
+Almost never. Nearly every directory on this page is a website and nothing else — an assistant can only read what it happens to have crawled. These three directories answer different questions.
 
 - [WhatAreYouBuilding.AI](https://whatareyoubuilding.ai/mcp) — Agents can query the directory for what builders are shipping, filtered by country, category and funding stage · `eyes+dofollow` · the same listings a person browses, over MCP
+- [Altworthy](https://altworthy.com/agents) — Agents comparing software · products and their owners · global · `nofollow` · query alternatives to Gmail and check who owns each service over MCP
 - [Official MCP Registry](https://registry.modelcontextprotocol.io) — **A different job, listed to prevent confusion.** This is a registry of MCP *servers* for developers to install. It is not a directory of founders or products, and it will not help anyone discover what you built.
 
-That is the whole section. If you find a third, send it.
+If you find another, send it.
 
 ### 7. What should I skip?
 
